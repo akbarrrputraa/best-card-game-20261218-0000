@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duels — a card duel against the Warden</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-glyph">▲◆ϟ●</span> EMBERFALL DUELS</div>
+    <div class="top-actions">
+      <span id="score-chip" title="Damage dealt this duel">⚔ 0</span>
+      <button id="sound-btn" type="button" aria-label="Toggle sound">🔊 Sound</button>
+      <button id="help-btn" type="button">? How to play</button>
+      <button id="restart-btn" type="button">↻ New duel</button>
+    </div>
+  </header>
+
+  <div id="table-mount"></div>
+
+  <footer id="controls">
+    <p class="hint">Click a card (or press 1–8) to play it · Space ends the turn · R restarts</p>
+    <button id="end-turn" type="button">END TURN ⏭</button>
+  </footer>
+
+  <section id="overlay" hidden></section>
+  <div id="fx"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
